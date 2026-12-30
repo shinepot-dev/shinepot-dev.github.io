@@ -4,69 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>shinepot</title>
-<meta name="description" content="Games and tools by shinepot, for iPhone, iPad and Mac.">
+<meta name="description" content="Games and tools for iPhone, iPad and Mac.">
 <meta property="og:title" content="shinepot">
 <meta property="og:description" content="Games and tools for iPhone, iPad and Mac.">
-<meta property="og:image" content="https://www.shinepot.com/img/hero-wide.jpg">
+<meta property="og:image" content="https://www.shinepot.com/img/games-wide.jpg">
+<link rel="canonical" href="https://www.shinepot.com/">
 <meta name="theme-color" content="#07051A">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
 <script>try{var l=localStorage.getItem('lang')}catch(e){}document.documentElement.lang=l||(/^ko/i.test(navigator.language)?'ko':'en')</script>
-<style>
-:root{color-scheme:dark;--bg:#07051A;--deep:#1a0b33;--ink:#f6f1ff;--soft:#c3b7da;--sun:#ffb347;--pink:#ff5f8f}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 ui-rounded,"SF Pro Rounded",-apple-system,"Apple SD Gothic Neo","Segoe UI",sans-serif;overflow-x:clip}
-html[lang=ko] body{word-break:keep-all}
-html[lang=en] [lang=ko],html[lang=ko] [lang=en]{display:none}
-img{display:block;max-width:100%}
-a{color:var(--sun)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-header{position:relative;background:var(--bg)}
-header img{width:100%;height:min(78vh,56.2vw);object-fit:cover;object-position:50% 55%}
-nav{position:absolute;inset:0 0 auto;display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:12px max(5vw,16px)}
-nav a,button{font:inherit;font-size:16px;color:var(--ink);background:#07051ab3;border:0;border-radius:22px;padding:0 18px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-section{padding:clamp(36px,5vw,72px) max(5vw,16px)}
-section>*{max-width:1180px;margin-inline:auto}
-h2{font-size:clamp(32px,4.5vw,48px);line-height:1.05;margin-block:0 28px}
-h3{font-size:24px;line-height:1.2;margin:0}
-p{margin:6px 0 0;color:var(--soft)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
-.app>a{display:block;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--deep)}
-.app>a img{width:100%;height:100%;object-fit:cover}
-.app>a.solo{display:grid;place-items:center}
-.app>a.solo img{width:auto;height:62%;border-radius:22%;box-shadow:0 14px 30px #0006}
-.ice{background:linear-gradient(#8fd3f4,#e8f7ff)!important}.wood{background:linear-gradient(#d9a066,#a8683a)!important}
-.about{display:flex;gap:16px;margin-top:16px}
-.about>img{width:64px;height:64px;border-radius:15px;flex:none}
-.links{display:flex;flex-wrap:wrap;gap:0 20px}
-.links a{min-height:44px;display:inline-flex;align-items:center}
-#tools{background:linear-gradient(#3a1150,#1a0b33)}
-#tools .about{margin:0}#tools .about>img{width:96px;height:96px;border-radius:22px}
-footer{padding:28px max(5vw,16px);color:var(--soft);font-size:15px;text-align:center}
-@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}header img{height:min(76vh,125vw)}}
-</style>
 </head>
-<body>
-<header>
-<picture><source media="(max-width:700px)" srcset="img/hero-tall.jpg"><img src="img/hero-wide.jpg" alt="shinepot games"></picture>
-<nav><a href="#games"><span lang="en">Games</span><span lang="ko">게임</span></a><a href="#tools"><span lang="en">Tools</span><span lang="ko">도구</span></a><button id="lang" type="button"><span lang="en">한국어</span><span lang="ko">English</span></button></nav>
+<body class="">
+<nav><button id="lang" type="button"><span lang="en">한국어</span><span lang="ko">English</span></button></nav>
 <h1>shinepot</h1>
-</header>
-<main>
-<section id="games"><h2><span lang="en">Games</span><span lang="ko">게임</span></h2><div class="grid">
-<article class="app"><a href="/steel-canopy-site/" tabindex="-1" aria-hidden="true"><img src="img/steel-canopy-shot.jpg" alt="" loading="lazy"></a><div class="about"><img src="img/steel-canopy.png" alt=""><div><h3><span lang="en">Steel Canopy</span><span lang="ko">강철 낙하산</span></h3><p><span lang="en">One drop. One ranger. Top-down tactical action behind enemy lines.</span><span lang="ko">단 한 번의 강하, 단 한 명의 레인저. 적진에서 벌어지는 탑다운 전술 액션.</span></p><p>Mac, iPhone, iPad</p><div class="links"><a href="/steel-canopy-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/steel-canopy-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/steel-canopy-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-<article class="app"><a href="/ashfall-run-site/" tabindex="-1" aria-hidden="true"><img src="img/ashfall-run-shot.jpg" alt="" loading="lazy"></a><div class="about"><img src="img/ashfall-run.png" alt=""><div><h3><span lang="en">ASHFALL RUN</span><span lang="ko">ASHFALL RUN</span></h3><p><span lang="en">Race, wreck your rivals and outrun the Overwatch in a neon city buried in ash.</span><span lang="ko">화산재에 묻힌 네온 도시에서 달리고, 부수고, 오버워치를 따돌리세요.</span></p><p>iPhone, iPad</p><div class="links"><a href="/ashfall-run-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/ashfall-run-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/ashfall-run-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-<article class="app"><a href="/ashen-circuit-site/" tabindex="-1" aria-hidden="true"><img src="img/ashen-circuit-shot.jpg" alt="" loading="lazy"></a><div class="about"><img src="img/ashen-circuit.png" alt=""><div><h3><span lang="en">Dawn Protocol</span><span lang="ko">새벽 프로토콜</span></h3><p><span lang="en">Six who were thrown away, one city to wake. Real-time squad tactics.</span><span lang="ko">버려진 여섯, 깨워야 할 도시 하나. 실시간 분대 전술 게임.</span></p><p>iPhone, iPad</p><div class="links"><a href="/ashen-circuit-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/ashen-circuit-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/ashen-circuit-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-<article class="app"><a href="/pungun-janggi-site/" tabindex="-1" aria-hidden="true"><img src="img/pungun-janggi-shot.jpg" alt="" loading="lazy"></a><div class="about"><img src="img/pungun-janggi.png" alt=""><div><h3><span lang="en">Pungun Janggi</span><span lang="ko">풍운장기</span></h3><p><span lang="en">Korean janggi and Japanese shogi with pieces that come alive and fight.</span><span lang="ko">말들이 살아 움직이며 싸우는 한국 장기와 일본 장기.</span></p><p>iPhone, iPad, Mac</p><div class="links"><a href="/pungun-janggi-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/pungun-janggi-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/pungun-janggi-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-<article class="app"><a class="solo ice" href="/gogopenguin-site/" tabindex="-1" aria-hidden="true"><img src="img/gogopenguin.png" alt="" loading="lazy"></a><div class="about"><div><h3><span lang="en">Go Go Penguin</span><span lang="ko">Go Go 펭귄</span></h3><p><span lang="en">Guide penguins who only walk forward home to the igloo. 200 levels.</span><span lang="ko">앞으로만 가는 펭귄들을 이글루까지. 퍼즐 200판.</span></p><div class="links"><a href="/gogopenguin-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/gogopenguin-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/gogopenguin-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-<article class="app"><a class="solo wood" href="/alkkagi-site/" tabindex="-1" aria-hidden="true"><img src="img/alkkagi.png" alt="" loading="lazy"></a><div class="about"><div><h3><span lang="en">Alkkagi</span><span lang="ko">알까기</span></h3><p><span lang="en">The Korean stone-flicking game. Knock your rival's stones off the board.</span><span lang="ko">엄지를 붙이고 검지로 톡. 상대 알을 판 밖으로 떨어뜨리세요.</span></p><p>iPhone, iPad</p><div class="links"><a href="/alkkagi-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/alkkagi-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/alkkagi-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-</div></section>
-<section id="tools"><h2><span lang="en">Tools</span><span lang="ko">도구</span></h2><div class="grid">
-<article class="app"><div class="about"><img src="img/private-secretary.png" alt=""><div><h3><span lang="en">My Private Secretary</span><span lang="ko">나의 개인 비서</span></h3><p><span lang="en">An AI assistant that runs only on your Mac. Free, private, no account.</span><span lang="ko">내 Mac에서만 도는 무료 AI 비서. 계정이 필요 없습니다.</span></p><p>Mac, iPhone</p><div class="links"><a href="/private-secretary-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/private-secretary-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/private-secretary-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-<article class="app"><div class="about"><img src="img/photobridge.png" alt=""><div><h3><span lang="en">PhotoBridge</span><span lang="ko">PhotoBridge</span></h3><p><span lang="en">New iPhone photos and videos, straight into Photos on your Mac.</span><span lang="ko">iPhone의 새 사진과 동영상을 Mac의 사진 앱으로.</span></p><p>iPhone, Mac</p><div class="links"><a href="/photobridge-site/"><span lang="en">Open page</span><span lang="ko">페이지 열기</span></a><a href="/photobridge-site/support.html"><span lang="en">Support</span><span lang="ko">지원</span></a><a href="/photobridge-site/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보</span></a></div></div></div></article>
-</div></section>
-</main>
-<footer>© 2026 shinepot</footer>
+<div class="home" role="main">
+<a class="g" href="/games/"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="/img/games-wide.jpg"><img src="/img/games-tall.jpg" alt="shinepot games"></picture><b><span lang="en">See games</span><span lang="ko">게임 보기</span></b></a>
+<a class="t" href="/tools/"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="/img/tools-wide.jpg"><img src="/img/tools-tall.jpg" alt="shinepot tools"></picture><b><span lang="en">See tools</span><span lang="ko">도구 보기</span></b></a>
+</div>
 <script>document.getElementById('lang').onclick=()=>{const h=document.documentElement;h.lang=h.lang==='ko'?'en':'ko';try{localStorage.setItem('lang',h.lang)}catch(e){}}</script>
 </body>
 </html>
