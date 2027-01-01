@@ -30,10 +30,13 @@ main{padding:clamp(28px,4vw,56px) max(5vw,16px) 64px;max-width:1300px;margin-inl
 .art.solo img{width:35%;height:auto;border-radius:22%;box-shadow:0 14px 30px #0006}
 .about{display:flex;gap:16px;margin-top:16px}
 .about>img{width:64px;height:64px;border-radius:15px;flex:none}
-h2{font-size:24px;line-height:1.2;margin:0}
+h2{font-size:30px;line-height:1.2;margin:0 0 22px}
+.grid+h2{margin-top:64px}
+h3{font-size:24px;line-height:1.2;margin:0}
 p{margin:6px 0 0;color:var(--soft)}
-.links{display:flex;flex-wrap:wrap;gap:0 20px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:8px}
 .links a{min-height:44px;display:inline-flex;align-items:center}
+.links .get{background:var(--hot);color:var(--bg);font-weight:700;text-decoration:none;padding:0 18px;border-radius:22px}
 footer{padding:0 16px 28px;color:var(--soft);font-size:15px;text-align:center}
 @media(max-width:700px),(orientation:portrait){.home{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr))}.home b{bottom:2%;font-size:15px;padding:4px 18px}}
 @media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}header img{height:56vw}}

@@ -49,8 +49,16 @@ def card(a):
         c = a["colors"]
         art = f'<a class="art solo" style="background:linear-gradient({e(c[0])},{e(c[1])})" href="{e(base)}" tabindex="-1" aria-hidden="true"><img src="{icon}" alt="" loading="lazy"></a>'
         small = ""
+    store = "".join(f'<a class="get" href="{e(u)}">{e(n)}</a>' for n, u in a.get("store", {}).items())
     plat = f'<p>{e(a["platforms"])}</p>' if a.get("platforms") else ""
-    return f"""<article>{art}<div class="about">{small}<div><h2>{bi(a["name"])}</h2><p>{bi(a["desc"])}</p>{plat}<div class="links"><a href="{e(base)}">{t("Open page", "페이지 열기")}</a><a href="{e(support)}">{t("Support", "지원")}</a><a href="{e(privacy)}">{t("Privacy", "개인정보")}</a></div></div></div></article>"""
+    return f"""<article>{art}<div class="about">{small}<div><h3>{bi(a["name"])}</h3><p>{bi(a["desc"])}</p>{plat}<div class="links">{store}<a href="{e(base)}">{t("Open page", "페이지 열기")}</a><a href="{e(support)}">{t("Support", "지원")}</a><a href="{e(privacy)}">{t("Privacy", "개인정보")}</a></div></div></div></article>"""
+
+def section(en, ko, apps):
+    return f'<h2>{t(en, ko)}</h2>\n<div class="grid">\n' + "\n".join(map(card, apps)) + "\n</div>" if apps else ""
+
+def lists(apps):  # an app with a "store" link is out; one without is coming soon
+    return "\n".join(filter(None, (section("Out now", "출시 중", [a for a in apps if a.get("store")]),
+                                   section("Coming soon", "출시 예정", [a for a in apps if not a.get("store")]))))
 
 def door(k, en, ko):
     return f'<a class="{k[0]}" href="/{k}/"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="/img/{k}-wide.jpg"><img src="/img/{k}-tall.jpg" alt="shinepot {k}"></picture><b>{t(en, ko)}</b></a>'
@@ -64,5 +72,5 @@ write("index.html", page("shinepot", "Games and tools for iPhone, iPad and Mac."
     ).replace('<main class="home">', '<div class="home" role="main">').replace("</main>", "</div>"))
 for k, other, en, ko in (("games", "tools", "Tools", "도구"), ("tools", "games", "Games", "게임")):
     write(f"{k}/index.html", page(f"shinepot {k}", f"{k.capitalize()} by shinepot, for iPhone, iPad and Mac.", f"{k}-wide.jpg", f"/{k}/", k,
-        f'<header><nav><a href="/">{t("Home", "처음으로")}</a><a href="/{other}/">{t(en, ko)}</a>{BTN}</nav>\n<img src="/img/{k}-wide.jpg" alt="shinepot {k}"></header>\n<h1>shinepot {k}</h1>\n<main class="grid">\n' + "\n".join(map(card, data[k])) + "\n</main>\n<footer>© 2026 shinepot</footer>"))
+        f'<header><nav><a href="/">{t("Home", "처음으로")}</a><a href="/{other}/">{t(en, ko)}</a>{BTN}</nav>\n<img src="/img/{k}-wide.jpg" alt="shinepot {k}"></header>\n<h1>shinepot {k}</h1>\n<main>\n' + lists(data[k]) + "\n</main>\n<footer>© 2026 shinepot</footer>"))
 print("built:", ", ".join(f"{k} {len(data[k])}" for k in ("games", "tools")))
