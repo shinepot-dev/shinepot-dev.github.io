@@ -1,0 +1,34 @@
+name: Check App Store releases
+on:
+  schedule:
+    - cron: "17 0 * * *" # every day, 09:17 in Korea
+  workflow_dispatch:
+permissions:
+  contents: write # commit the change
+  pages: write # publish it
+  actions: write # keep the daily run on
+concurrency: check-releases
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move released apps to "Out now"
+        run: |
+          moved=$(python3 check_releases.py)
+          echo "Released: ${moved:-none}"
+          [ -n "$moved" ] || exit 0
+          python3 build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps.json games tools index.html
+          git commit -m "Release $moved"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          # A push made by a workflow does not publish Pages by itself.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Keep the schedule on
+        # GitHub turns schedules off after 60 days without activity in the repository.
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/check-releases.yml/enable"
