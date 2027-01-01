@@ -1,5 +1,6 @@
 {
   "games": [
+    {"slug": "nudge-a-star", "name": {"en": "Nudge a Star", "ko": "별 미는 여우"}, "desc": {"en": "Help a little fox push sleepy stars home and light up the constellations. New puzzles every month.", "ko": "꼬마 여우와 졸린 별을 밀어 별자리를 밝히는 포근한 퍼즐. 매달 새 판이 열려요."}, "platforms": "iPhone, iPad", "shot": true},
     {"slug": "steel-canopy", "name": {"en": "Steel Canopy", "ko": "강철 낙하산"}, "desc": {"en": "One drop. One ranger. Top-down tactical action behind enemy lines.", "ko": "단 한 번의 강하, 단 한 명의 레인저. 적진에서 벌어지는 탑다운 전술 액션."}, "platforms": "Mac, iPhone, iPad", "shot": true},
     {"slug": "ashfall-run", "name": {"en": "ASHFALL RUN", "ko": "ASHFALL RUN"}, "desc": {"en": "Race, wreck your rivals and outrun the Overwatch in a neon city buried in ash.", "ko": "화산재에 묻힌 네온 도시에서 달리고, 부수고, 오버워치를 따돌리세요."}, "platforms": "iPhone, iPad", "shot": true},
     {"slug": "ashen-circuit", "name": {"en": "Dawn Protocol", "ko": "새벽 프로토콜"}, "desc": {"en": "Six who were thrown away, one city to wake. Real-time squad tactics.", "ko": "버려진 여섯, 깨워야 할 도시 하나. 실시간 분대 전술 게임."}, "platforms": "iPhone, iPad", "shot": true},
